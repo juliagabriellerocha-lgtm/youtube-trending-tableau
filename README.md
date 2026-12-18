@@ -31,6 +31,12 @@ Projeto do bootcamp de Análise de Dados da TripleTen (Sprint 12).
 1. Abra o [dashboard no Tableau Public](https://public.tableau.com/app/profile/julia.rocha1408/viz/SterlingDraper-VideosemaltanoYouTube/VideosemaltaYouTube) e use os filtros de período e região.
 2. Para montar sua própria versão, baixe o `trending_by_time.csv` e conecte o arquivo no Tableau Public ou no Tableau Desktop.
 
+## ⚠️ Limitações e próximos passos
+
+- A base cobre apenas o período e os países fornecidos no projeto da TripleTen.
+- O dashboard mostra tendências de categorias, não as causas da popularidade dos vídeos.
+- Próximo passo: documentar os campos calculados e os filtros do dashboard e publicar o workbook (.twbx) junto com a base.
+
 ## 📫 Contato
 
 [LinkedIn](https://www.linkedin.com/in/juliarocha-comercial) | juliagabriellerocha@outlook.com
